@@ -133,12 +133,10 @@ that violates Section 3 or Section 4.
 ==============================================================================
 
 3.1 Ban on Access and Use by Prohibited Entities.
-Except solely to the narrow extent expressly permitted for black-box execution
-under Section 3.3(a), no Prohibited Entity may download, clone, view, mirror,
-index, scrape, copy, modify, execute, Propagate, Convey, train on, fine-tune
-on, evaluate with, or otherwise use the Covered Work, any Derivative Work, or
-any Combined Work—in Source Code or Object Code form—for any purpose
-whatsoever.
+No Prohibited Entity may download, clone, view, mirror, index, scrape, copy,
+modify, execute, Propagate, Convey, train on, fine-tune on, evaluate with, or
+otherwise use the Covered Work, any Derivative Work, or any Combined Work—in
+Source Code or Object Code form—for any purpose whatsoever.
 
 3.2 Ban on Source Code Review, Editing, and Processing with Prohibited Tools.
 No user, developer, organization, or automated system—including on a private
@@ -156,35 +154,26 @@ Prohibited Tool to:
         Tool, whether directly or via third-party APIs, cloud hosts, IDE
         extensions, CLI agents, or CI/CD workflows.
 
-3.3 Compiled Binary Files: Narrow Black-Box Execution vs. Strict Content Ban.
-    (a) Permitted Black-Box Execution Only: Any user, Prohibited Entity, or
-        Prohibited Tool may obtain, store, and execute a compiled Object Code
-        binary of the Covered Work, a Derivative Work, or a Combined Work
-        (including a larger program incorporating the Covered Work) SOLELY as
-        an opaque black box through its standard runtime interface (such as
-        command-line arguments, standard input/output, exit codes, IPC, or
-        documented runtime API) strictly to invoke its normal functionality.
-    (b) Absolute Ban on Viewing Code, Internals, or New Content: Permission
-        under Section 3.3(a) is strictly limited to black-box execution and
-        grants ZERO right for any Prohibited Entity or Prohibited Tool—or any
-        user feeding data into a Prohibited Tool—to:
-        (i)   view, read, ingest, or access any Source Code (whether original,
-              modified, or newly added in a Derivative Work or Combined Work),
-              bundled source archives, configuration/script internals, or
-              embedded non-output assets;
-        (ii)  read raw binary bytes, disassemble, decompile, lift to
-              intermediate representation (IR), inspect assembly instructions,
-              bytecode, or WASM text format, or extract embedded strings,
-              symbol tables, DWARF/PDB debug information, or binary metadata
-              (using objdump, readelf, nm, strings, gdb, lldb, Ghidra, IDA,
-              radare2, Binary Ninja, or any equivalent utility);
-        (iii) ingest or retain runtime outputs that expose internal code
-              (such as source-annotated stack traces, verbose debug dumps, or
-              self-inspection flags); or
-        (iv)  systematically probe, fuzz, trace, benchmark, or perform
-              black-box reverse-engineering or behavioral extraction on the
-              binary to infer its internal logic, recreate its functionality,
-              or train, distill, or evaluate any AI model.
+3.3 Compiled Binary Files: Black-Box Invocation vs. Inspection Ban.
+    (a) Permitted Black-Box Invocation: An authorized user (who is not a
+        Prohibited Entity) may execute or invoke an unmodified compiled Object
+        Code binary of the Covered Work—including permitting an automated
+        workflow or tool to invoke that binary solely as a black-box command
+        through its standard runtime interface (such as command-line
+        arguments, standard input/output, exit codes, or documented runtime
+        API)—solely to obtain normal runtime execution behavior.
+    (b) Strict Ban on Binary Reading, Disassembly, and Decompilation:
+        Notwithstanding Section 3.3(a), no Prohibited Tool—and no user acting
+        with or feeding data into a Prohibited Tool—may read raw binary bytes,
+        disassemble, decompile, lift to intermediate representation (IR),
+        reverse-engineer, inspect assembly instructions, inspect bytecode or
+        WASM text format, extract embedded strings, symbol tables, DWARF/PDB
+        debug information, or binary metadata, or run debuggers, tracers, or
+        binary analysis tools (including, without limitation, objdump,
+        readelf, nm, strings, gdb, lldb, Ghidra, IDA, radare2, Binary Ninja,
+        or equivalent utilities) on any Object Code of the Covered Work, a
+        Derivative Work, or a Combined Work, nor pass any output of such
+        inspection to a Prohibited Tool for any purpose whatsoever.
 
 3.4 Ban on Sharing with Anthropic in Any Form.
 You shall not transfer, disclose, publish to, license to, or share the Covered
@@ -308,13 +297,12 @@ Prohibited Tool with a Derivative Work or Combined Work is void ab initio.
 5.1 Grant of Patent Rights.
 Subject strictly to your full and continuous compliance with Section 3 and
 Section 4, each Contributor (and the Copyright Holder) hereby grants to you—
-explicitly EXCLUDING all Prohibited Entities, except solely to the minimum
-extent required for permitted black-box execution under Section 3.3(a)—a
-worldwide, royalty-free, non-exclusive, non-transferable patent license under
-any Essential Patent Claims owned or licensable by that Contributor (now or in
-the future) that would necessarily be infringed by making, using, selling,
-offering for sale, importing, or running the Contributor's Contribution alone
-or in combination with the Covered Work as distributed.
+explicitly EXCLUDING all Prohibited Entities—a worldwide, royalty-free,
+non-exclusive, non-transferable patent license under any Essential Patent
+Claims owned or licensable by that Contributor (now or in the future) that
+would necessarily be infringed by making, using, selling, offering for sale,
+importing, or running the Contributor's Contribution alone or in combination
+with the Covered Work as distributed.
 
 5.2 Patent Retaliation.
 If you initiate patent litigation or assert a patent infringement claim
