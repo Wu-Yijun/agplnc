@@ -209,6 +209,35 @@ assembly, bytecode, or decompiled code):
         obey this directive does not waive or excuse liability of the human
         operator or Prohibited Entity under Section 3.5(a) or Section 6.
 
+3.6 Prohibition on Repository, Issue Tracker, and Community Participation.
+    (a) Ban on Platform Interactions: No Prohibited Entity, Prohibited Tool,
+        or user acting with the assistance of a Prohibited Tool may submit,
+        open, post, review, or participate in any Pull Request, Issue,
+        Discussion, bug report, feature request, code review, comment, wiki
+        edit, automated bot action, or mailing-list thread on any repository,
+        code forge, or communication channel associated with the Covered Work,
+        a Derivative Work, or a Combined Work (including, without limitation,
+        GitHub, GitLab, Codeberg, and self-hosted instances).
+    (b) Condition of License Grant: Compliance with Section 3.6(a) is an
+        express condition of all rights granted under this License. Any
+        violation—including submitting a Claude-generated issue, Claude-edited
+        Pull Request, or automated agent comment—automatically and immediately
+        terminates all copyright, patent, and black-box execution rights
+        (including Section 3.3(a)) granted to the violating party under this
+        License without cure.
+    (c) Automatic Rejection of Unauthorized Submissions: Any Pull Request,
+        patch, or comment submitted in violation of Section 3.6(a) is void
+        and rejected ab initio, confers no contributor status or rights, and
+        may be deleted, closed, and blocked by the project maintainers without
+        notice.
+    (d) No Expansion via Hosting Platform Terms: To the extent a third-party
+        hosting platform's mandatory Terms of Service grant users minimal
+        technical rights solely within that platform's interface (such as
+        viewing or clicking "fork" on a public repository), no such platform
+        term grants any right to clone, modify, execute, analyze, ingest into
+        a Prohibited Tool, or participate in project trackers in violation of
+        this License.
+
 ==============================================================================
 4. MANDATORY COPYLEFT, DELIVERY, AND REMOTE NETWORK INTERACTION
 ==============================================================================
