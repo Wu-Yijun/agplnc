@@ -58,7 +58,15 @@ $Files = @(
 Write-Host "Installing AGPLNC ($Repo@$Ref)"
 Write-Host "  Holder : $Holder"
 Write-Host "  Project: $Project"
-Write-Host "  Year   : $Year`n"  $Installed = 0 $Skipped = 0  foreach ($Item in $Files) { $Src = $Item.Src $Dst = $Item.Dst $DestPath = Join-Path (Get-Location).Path ($Dst -replace '/', [System.IO.Path]::DirectorySeparatorChar)  if ((Test-Path $DestPath) -and (-not $Force)) { Write-Host "  [skip]  $Dst (already exists; set `$env:AGPLNC_FORCE='1' or -Force to overwrite)"
+Write-Host "  Year   : $Year`n"
+$Installed = 0
+$Skipped = 0
+foreach ($Item in $Files) {
+    $Src = $Item.Src
+    $Dst = $Item.Dst
+    $DestPath = Join-Path (Get-Location).Path ($Dst -replace '/', [System.IO.Path]::DirectorySeparatorChar) 
+    if ((Test-Path $DestPath) -and (-not $Force)) {
+        Write-Host "  [skip]  $Dst (already exists; set `$env:AGPLNC_FORCE='1' or -Force to overwrite)"
         $Skipped++
         continue
     }
