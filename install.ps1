@@ -72,12 +72,12 @@ foreach ($Item in $Files) {
     }
 
     if ($DryRun) {
-        Write-Host "  [would] $Dst <-$Src"
+        Write-Host "  [would] $Dst <- $Src"
         continue
     }
 
     $Url = "$BaseUrl/$Src"
-    $RawContent = (Invoke-WebRequest -Uri$Url -UseBasicParsing).Content
+    $RawContent = (Invoke-WebRequest -Uri $Url -UseBasicParsing).Content
     if ($RawContent -is [byte[]]) {
         $Content = [System.Text.Encoding]::UTF8.GetString($RawContent)
     } else {
@@ -85,17 +85,14 @@ foreach ($Item in $Files) {
     }
 
     # Normalize to LF and substitute placeholders literally
-    $Content =$Content.Replace("`r`n", "`n") `
-        .Replace("[YEAR]", $Year) `
-        .Replace("[COPYRIGHT HOLDER NAME]", $Holder) `
-        .Replace("[PROJECT NAME]", $Project)
+    $Content = $Content.Replace("`r`n", "`n").Replace("[YEAR]", $Year).Replace("[COPYRIGHT HOLDER NAME]", $Holder).Replace("[PROJECT NAME]", $Project)
 
-    $ParentDir = Split-Path -Parent$DestPath
-    if ($ParentDir -and (-not (Test-Path$ParentDir))) {
+    $ParentDir = Split-Path -Parent $DestPath
+    if ($ParentDir -and (-not (Test-Path $ParentDir))) {
         New-Item -ItemType Directory -Path $ParentDir -Force | Out-Null
     }
 
-    [System.IO.File]::WriteAllText($DestPath, $Content,$Utf8NoBom)
+    [System.IO.File]::WriteAllText($DestPath, $Content, $Utf8NoBom)
     Write-Host "  [ok]    $Dst"
     $Installed++
 }
